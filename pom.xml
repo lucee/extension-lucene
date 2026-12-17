@@ -20,8 +20,7 @@
         <revision>${extension.version.base}.${extension.version.build}${extension.version.qualifier}</revision>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.build.timestamp.format>yyyy-MM-dd HH:mm:ss</maven.build.timestamp.format>
-        <maven.compiler.source>11</maven.compiler.source>
-        <maven.compiler.target>11</maven.compiler.target>
+        <maven.compiler.release>11</maven.compiler.release>
         <id>EFDEB172-F52E-4D84-9CD1A1F561B3DFC8</id>
         <image>https://raw.githubusercontent.com/lucee/extension-lucene/master/source/images/logo.png</image>
         <buildDate>${maven.build.timestamp}</buildDate>
